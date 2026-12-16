@@ -1,0 +1,132 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f0;
+    color: #222;
+}
+
+header {
+    background: #075b29;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f5d000;
+}
+
+.portada {
+    background: linear-gradient(
+        rgba(0,0,0,0.55),
+        rgba(0,0,0,0.55)
+    ), url("https://images.unsplash.com/photo-1522778119026-d647f0596c20");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.portada h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.boton {
+    display: inline-block;
+    background: #f5d000;
+    color: black;
+    padding: 12px 25px;
+    margin-top: 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+section {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #075b29;
+    margin-bottom: 20px;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    background: white;
+    padding: 30px;
+    width: 220px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+.tarjeta h3 {
+    color: #075b29;
+    margin-bottom: 10px;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    padding: 13px;
+    border: 1px solid #aaa;
+    border-radius: 7px;
+}
+
+button {
+    background: #075b29;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0b853d;
+}
+
+#mensaje {
+    margin-top: 20px;
+    color: green;
+    font-weight: bold;
+}
+
+footer {
+    background: #073d20;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}

@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia de Fútbol</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>⚽ ACADEMIA DE FÚTBOL EL CAMPEÓN</h1>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#categorias">Categorías</a>
+            <a href="#horarios">Horarios</a>
+            <a href="#inscripcion">Inscripción</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="portada">
+        <h2>¡FORMA PARTE DE NUESTRO EQUIPO!</h2>
+        <p>Aprende, entrena y conviértete en un campeón.</p>
+        <a href="#inscripcion" class="boton">Inscríbete ahora</a>
+    </section>
+
+    <section id="nosotros">
+        <h2>¿Quiénes somos?</h2>
+        <p>
+            Somos una academia de fútbol dedicada a formar
+            jóvenes deportistas mediante entrenamiento,
+            disciplina, responsabilidad y trabajo en equipo.
+        </p>
+    </section>
+
+    <section id="categorias">
+        <h2>Nuestras categorías</h2>
+
+        <div class="contenedor">
+            <div class="tarjeta">
+                <h3>Sub 8</h3>
+                <p>Niños de 6 a 8 años.</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Sub 12</h3>
+                <p>Niños de 9 a 12 años.</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Sub 16</h3>
+                <p>Jóvenes de 13 a 16 años.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="horarios">
+        <h2>Horarios de entrenamiento</h2>
+        <p>Lunes, miércoles y viernes</p>
+        <p>4:00 PM - 6:00 PM</p>
+    </section>
+
+    <section id="inscripcion">
+        <h2>Formulario de inscripción</h2>
+
+        <form id="formulario">
+            <input type="text" id="nombre"
+                placeholder="Nombre del alumno" required>
+
+            <input type="number" id="edad"
+                placeholder="Edad" min="5" max="18" required>
+
+            <input type="text" id="apoderado"
+                placeholder="Nombre del apoderado" required>
+
+            <input type="tel" id="telefono"
+                placeholder="Número de teléfono" required>
+
+            <button type="submit">Registrar alumno</button>
+        </form>
+
+        <p id="mensaje"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Academia de Fútbol El Campeón</p>
+        <p>¡El futuro del fútbol comienza aquí!</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
