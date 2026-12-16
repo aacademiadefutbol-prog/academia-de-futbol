@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Academia de Fútbol El Campeón: formación deportiva para niños y jóvenes.">
+  <title>Academia de Fútbol El Campeón</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+  <header class="barra">
+    <a class="marca" href="#inicio" aria-label="Academia El Campeón, inicio">
+      <span class="escudo"><i class="fa-solid fa-futbol"></i><small>★ ★ ★</small></span>
+      <span class="marca-texto"><small>ACADEMIA DE FÚTBOL</small><strong>EL CAMPEÓN</strong></span>
+    </a>
+    <nav class="menu">
+      <a class="activo" href="#inicio"><i class="fa-solid fa-house"></i> Inicio</a>
+      <a href="#nosotros"><i class="fa-solid fa-users"></i> Nosotros</a>
+      <a href="#categorias"><i class="fa-solid fa-trophy"></i> Categorías</a>
+      <a href="#horarios"><i class="fa-regular fa-calendar-days"></i> Horarios</a>
+      <a href="#inscripcion"><i class="fa-solid fa-pen"></i> Inscripción</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="portada" id="inicio">
+      <div class="portada-contenido">
+        <h1>¡FORMA PARTE<br>DE <span>NUESTRO EQUIPO!</span></h1>
+        <p>Aprende, entrena y conviértete en un campeón.</p>
+        <a class="boton-amarillo" href="#inscripcion"><i class="fa-solid fa-futbol"></i> Inscríbete ahora</a>
+      </div>
+    </section>
+
+    <section class="paneles">
+      <article class="panel nosotros" id="nosotros">
+        <h2>¿Quiénes somos?</h2>
+        <div class="panel-cuerpo">
+          <p>Somos una academia de fútbol dedicada a formar jóvenes deportistas mediante entrenamiento, disciplina, responsabilidad y trabajo en equipo.</p>
+          <div class="aficion"><i class="fa-solid fa-people-group"></i></div>
+        </div>
+      </article>
+
+      <article class="panel categorias" id="categorias">
+        <h2>Nuestras categorías</h2>
+        <div class="panel-cuerpo tarjetas">
+          <div class="categoria">
+            <i class="fa-solid fa-futbol"></i>
+            <h3>Sub 8</h3><p>Niños de<br>6 a 8 años</p>
+          </div>
+          <div class="categoria">
+            <i class="fa-solid fa-futbol"></i>
+            <h3>Sub 12</h3><p>Niños de<br>9 a 12 años</p>
+          </div>
+          <div class="categoria">
+            <i class="fa-solid fa-futbol"></i>
+            <h3>Sub 16</h3><p>Jóvenes de<br>13 a 16 años</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="panel horarios" id="horarios">
+        <h2><i class="fa-regular fa-calendar-days"></i> Horarios de entrenamiento</h2>
+        <div class="panel-cuerpo horario-cuerpo">
+          <div class="horario-info">
+            <i class="fa-regular fa-clock"></i>
+            <strong>Lunes, Miércoles<br>y Viernes</strong>
+          </div>
+          <div class="hora">4:00 PM - 6:00 PM</div>
+          <div class="jugador"><i class="fa-solid fa-person-running"></i><i class="fa-solid fa-futbol"></i></div>
+        </div>
+      </article>
+
+      <article class="panel inscripcion" id="inscripcion">
+        <h2><i class="fa-solid fa-pen"></i> Formulario de inscripción</h2>
+        <div class="panel-cuerpo">
+          <form id="formulario">
+            <label class="campo"><i class="fa-solid fa-user"></i><input id="nombre" name="nombre" type="text" placeholder="Nombre del alumno" required></label>
+            <label class="campo"><i class="fa-regular fa-calendar-days"></i><input id="edad" name="edad" type="number" min="5" max="18" placeholder="Edad" required></label>
+            <label class="campo"><i class="fa-solid fa-users"></i><input id="apoderado" name="apoderado" type="text" placeholder="Nombre del apoderado" required></label>
+            <label class="campo"><i class="fa-solid fa-phone"></i><input id="telefono" name="telefono" type="tel" placeholder="Número de teléfono" required></label>
+            <button type="submit"><i class="fa-solid fa-paper-plane"></i> Registrar alumno</button>
+            <p class="mensaje" id="mensaje" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="frase"><i class="fa-solid fa-trophy"></i> ¡El futuro del fútbol comienza aquí!</div>
+    <div class="redes">
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+    <p>© 2026 Academia de Fútbol El Campeón</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

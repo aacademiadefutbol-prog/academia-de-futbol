@@ -1,0 +1,77 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --verde: #005426; --verde-oscuro: #00391d; --amarillo: #ffd000; }
+html { scroll-behavior: smooth; }
+body { font-family: "Roboto", Arial, sans-serif; color: #101820; background: #f5f7f5; }
+.barra { min-height: 96px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 10px 3.2%; color: white; background: linear-gradient(110deg,#003d20,#087136 55%,#00421f); border-bottom: 3px solid #e5c000; }
+.marca { display: flex; align-items: center; gap: 16px; color: white; text-decoration: none; flex-shrink: 0; }
+.escudo { width: 82px; height: 88px; display: flex; flex-direction: column; align-items: center; justify-content: center; color: white; background: linear-gradient(#075e2e,#002d19); border: 4px solid var(--amarillo); clip-path: polygon(50% 0,100% 15%,94% 72%,50% 100%,6% 72%,0 15%); text-shadow: 0 2px 3px #000; }
+.escudo .fa-futbol { font-size: 39px; }
+.escudo small { color: var(--amarillo); letter-spacing: 3px; font-size: 11px; }
+.marca-texto { display: flex; flex-direction: column; font-family: Oswald, sans-serif; font-style: italic; line-height: .98; }
+.marca-texto small { font-size: clamp(14px,1.6vw,23px); font-weight: 700; }
+.marca-texto strong { color: var(--amarillo); font-size: clamp(27px,3.1vw,46px); font-weight: 700; }
+.menu { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 8px; }
+.menu a { display: inline-flex; align-items: center; gap: 10px; padding: 13px 16px; color: white; text-decoration: none; font-weight: 700; font-size: clamp(14px,1.2vw,19px); border-radius: 11px; white-space: nowrap; }
+.menu a i { font-size: 22px; }
+.menu a:hover, .menu a.activo { background: var(--amarillo); color: #111; }
+.portada { min-height: 355px; display: flex; align-items: center; padding: 45px 7.5%; color: white; background: linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.48) 50%,rgba(0,0,0,.04)), url("https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=2000&q=85") center 53%/cover; border-bottom: 5px solid #0b7438; position: relative; }
+.portada:after { content: ""; position: absolute; right: 4%; top: 0; height: 100%; width: 7%; background: #16a34a; opacity: .55; clip-path: polygon(65% 0,100% 0,35% 100%,0 100%); pointer-events: none; }
+.portada-contenido { position: relative; z-index: 1; }
+.portada h1 { font-family: Oswald, sans-serif; font-size: clamp(38px,5.1vw,70px); line-height: .98; font-style: italic; font-weight: 700; text-shadow: 2px 3px 5px #000; }
+.portada h1 span { color: var(--amarillo); }
+.portada p { margin-top: 18px; font-size: clamp(18px,2vw,28px); font-weight: 700; font-style: italic; text-shadow: 1px 2px 4px #000; }
+.boton-amarillo { display: inline-flex; align-items: center; gap: 13px; margin-top: 23px; padding: 14px 27px; background: var(--amarillo); color: #101010; text-decoration: none; border-radius: 13px; font-size: 21px; font-weight: 900; box-shadow: 0 3px 8px #0005; }
+.boton-amarillo:hover { background: #ffe45b; transform: translateY(-2px); }
+.paneles { display: grid; grid-template-columns: 1fr 1.16fr 1.02fr 1.2fr; gap: 13px; padding: 18px 16px 22px; align-items: stretch; }
+.panel { background: white; border: 1px solid #0a6834; border-radius: 13px; overflow: hidden; box-shadow: 0 2px 5px #00000012; min-width: 0; }
+.panel h2 { min-height: 54px; display: flex; justify-content: center; align-items: center; gap: 9px; padding: 10px 8px; text-align: center; color: white; background: linear-gradient(100deg,#00552a,#08713a); font-family: Oswald, sans-serif; font-size: clamp(19px,2vw,28px); }
+.panel-cuerpo { padding: 17px 15px; min-height: 270px; }
+.nosotros .panel-cuerpo { display: flex; flex-direction: column; justify-content: space-between; font-size: 17px; line-height: 1.65; font-weight: 500; }
+.aficion { height: 115px; display: flex; align-items: end; justify-content: center; color: #00632d; font-size: 100px; background: linear-gradient(0deg,#d9eee0,white); overflow: hidden; }
+.tarjetas { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; }
+.categoria { background: #f0f2f4; border-radius: 10px; text-align: center; padding: 18px 5px; }
+.categoria > i { font-size: 48px; color: #101820; }
+.categoria h3 { margin: 12px 0 13px; font-size: 23px; }
+.categoria p { font-size: 17px; line-height: 1.35; }
+.horario-cuerpo { display: flex; flex-direction: column; gap: 14px; background: linear-gradient(#fff,#edf7ef); }
+.horario-info { display: flex; align-items: center; justify-content: center; gap: 16px; }
+.horario-info > i { font-size: 48px; }
+.horario-info strong { font-size: 21px; line-height: 1.25; }
+.hora { background: #00652d; color: white; text-align: center; border-radius: 12px; padding: 7px 4px; font-size: 22px; font-weight: 900; }
+.jugador { flex: 1; min-height: 100px; display: flex; align-items: end; justify-content: center; gap: 8px; color: #00612d; background: linear-gradient(0deg,#8dcf6c,#e8f4ff); font-size: 75px; }
+.jugador .fa-futbol { font-size: 30px; margin-bottom: 12px; }
+.inscripcion .panel-cuerpo { padding: 12px 14px; }
+#formulario { display: flex; flex-direction: column; gap: 9px; }
+.campo { display: flex; align-items: center; gap: 10px; }
+.campo i { width: 28px; text-align: center; color: #164b45; font-size: 20px; }
+.campo input { width: 100%; min-width: 0; height: 39px; padding: 8px 11px; border: 1px solid #aab8bb; border-radius: 8px; font: inherit; font-size: 15px; }
+#formulario button { border: 0; border-radius: 8px; padding: 11px; color: white; background: #00632c; font-size: 16px; font-weight: 800; cursor: pointer; }
+#formulario button:hover { background: #07833d; }
+.mensaje { min-height: 0; padding: 0; color: #075b29; font-size: 14px; font-weight: 700; text-align: center; }
+.mensaje:not(:empty) { background: #d9f4df; border-radius: 8px; padding: 9px; }
+footer { min-height: 80px; display: flex; align-items: center; justify-content: space-around; gap: 20px; padding: 16px 5%; color: white; background: linear-gradient(100deg,#00381c,#00572a,#002d18); border-top: 4px solid #0b7438; }
+.frase { font-family: Oswald,sans-serif; font-style: italic; font-size: clamp(18px,2.1vw,27px); font-weight: 700; }
+.frase i { color: var(--amarillo); margin-right: 12px; font-size: 30px; }
+.redes { display: flex; gap: 15px; }
+.redes a { width: 39px; height: 39px; display: grid; place-items: center; border-radius: 50%; color: white; background: #1676d2; font-size: 20px; text-decoration: none; }
+.redes a:nth-child(2) { background: #c42b91; }
+.redes a:nth-child(3) { background: #e62117; }
+footer p { font-weight: 700; text-align: center; }
+@media (max-width: 1100px) {
+  .barra { flex-direction: column; }
+  .menu { justify-content: center; }
+  .paneles { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 650px) {
+  .marca { gap: 8px; }
+  .escudo { width: 62px; height: 68px; }
+  .escudo .fa-futbol { font-size: 29px; }
+  .menu { gap: 3px; }
+  .menu a { padding: 9px; font-size: 13px; }
+  .menu a i { font-size: 16px; }
+  .portada { min-height: 330px; padding: 35px 6%; background-position: 60% center; }
+  .portada h1 { font-size: 39px; }
+  .paneles { grid-template-columns: 1fr; padding: 12px; }
+  .panel-cuerpo { min-height: 220px; }
+  footer { flex-direction: column; text-align: center; }
+}
