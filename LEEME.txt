@@ -1,0 +1,8 @@
+ACADEMIA DE FUTBOL EL CAMPEON
+
+1. Descomprime el ZIP.
+2. Abre la carpeta academia_futbol_el_campeon en Visual Studio Code.
+3. Abre index.html y pulsa Go Live (Live Server).
+4. No muevas la carpeta imagenes: contiene los recortes de la referencia.
+
+Las fuentes e iconos externos requieren internet. El formulario muestra una confirmacion, pero aun no guarda datos en una base de datos.

@@ -1,0 +1,50 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--verde:#005326;--verde2:#087139;--amarillo:#ffd000}
+html{scroll-behavior:smooth}
+body{font-family:Roboto,Arial,sans-serif;color:#101820;background:#fff}
+.barra{height:97px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:7px 3.2%;background:linear-gradient(100deg,#003c20,#087139 55%,#00421f);border-bottom:3px solid #e7c400;color:white}
+.marca{display:flex;align-items:center;gap:15px;text-decoration:none;color:white;flex-shrink:0}
+.escudo{width:82px;height:88px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#00401f;color:white;border:4px solid var(--amarillo);clip-path:polygon(50% 0,100% 15%,94% 72%,50% 100%,6% 72%,0 15%);text-shadow:0 2px 3px #000}
+.escudo .fa-futbol{font-size:39px}.escudo small{color:var(--amarillo);font-size:11px;letter-spacing:3px}
+.marca-texto{display:flex;flex-direction:column;line-height:.98;font-family:Oswald,sans-serif;font-style:italic}
+.marca-texto small{font-size:22px;font-weight:700}.marca-texto strong{font-size:43px;color:var(--amarillo)}
+.menu{display:flex;align-items:center;justify-content:flex-end;gap:8px}
+.menu a{display:flex;align-items:center;gap:10px;padding:13px 15px;color:white;text-decoration:none;font-weight:700;font-size:18px;border-radius:11px;white-space:nowrap}
+.menu a i{font-size:23px}.menu a:hover,.menu a.activo{background:var(--amarillo);color:#111}
+.portada{height:356px;display:flex;align-items:center;padding:30px 7.3%;color:white;position:relative;overflow:hidden;background-image:linear-gradient(90deg,#001b24 0%,rgba(0,19,31,.92) 28%,rgba(0,20,30,.35) 58%,rgba(0,0,0,0) 100%),url("imagenes/portada-estadio.jpg");background-size:cover;background-position:center 48%;border-bottom:5px solid #087239}
+.portada:before{content:"";position:absolute;left:0;top:0;width:4%;height:100%;background:#12813a;clip-path:polygon(65% 0,100% 0,35% 100%,0 100%);opacity:.8}
+.portada-contenido{position:relative;z-index:1}
+.portada h1{font-family:Oswald,sans-serif;font-style:italic;font-size:clamp(42px,5vw,70px);line-height:.98;font-weight:700;text-shadow:2px 3px 5px #000}
+.portada h1 span{color:var(--amarillo)}
+.portada p{margin-top:16px;font-size:27px;font-weight:700;font-style:italic;text-shadow:1px 2px 4px #000}
+.boton-amarillo{display:inline-flex;align-items:center;gap:13px;margin-top:22px;padding:13px 27px;background:var(--amarillo);color:#111;text-decoration:none;border-radius:13px;font-size:22px;font-weight:900}
+.paneles{display:grid;grid-template-columns:1fr 1.16fr 1.02fr 1.2fr;gap:13px;padding:18px 16px 22px;align-items:stretch}
+.panel{min-width:0;background:#fff;border:1px solid #0a6834;border-radius:13px;overflow:hidden;box-shadow:0 2px 5px #0001}
+.panel h2{height:54px;display:flex;justify-content:center;align-items:center;gap:9px;padding:8px 5px;text-align:center;color:white;background:linear-gradient(100deg,#00552a,#08713a);font-family:Oswald,sans-serif;font-size:clamp(18px,1.9vw,27px);white-space:nowrap}
+.panel-cuerpo{padding:16px 14px;height:292px}
+.nosotros .panel-cuerpo{display:flex;flex-direction:column;justify-content:space-between;font-size:17px;line-height:1.65;font-weight:500}
+.nosotros img{width:calc(100% + 28px);height:143px;margin:0 -14px -16px;object-fit:cover;object-position:center 60%}
+.tarjetas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.categoria{background:#f0f2f4;border-radius:10px;text-align:center;padding:15px 4px;height:216px}
+.categoria>i{font-size:53px;color:#101820}.categoria h3{margin:10px 0 13px;font-size:23px}.categoria p{font-size:17px;line-height:1.35}
+.horario-cuerpo{display:flex;flex-direction:column;gap:13px;padding:16px 14px 0;background:linear-gradient(#fff,#edf7ef)}
+.horario-info{display:flex;align-items:center;justify-content:center;gap:15px}
+.horario-info>i{font-size:47px}.horario-info strong{font-size:21px;line-height:1.25}
+.hora{background:#00652d;color:white;text-align:center;border-radius:12px;padding:7px 3px;font-size:21px;font-weight:900}
+.horario-cuerpo img{width:calc(100% + 28px);height:143px;margin:0 -14px;object-fit:cover;object-position:center}
+.inscripcion .panel-cuerpo{padding:11px 14px}
+#formulario{display:flex;flex-direction:column;gap:9px}
+.campo{display:flex;align-items:center;gap:10px}.campo i{width:28px;text-align:center;color:#164b45;font-size:20px}
+.campo input{width:100%;min-width:0;height:39px;padding:8px 11px;border:1px solid #aab8bb;border-radius:8px;font:inherit;font-size:15px}
+#formulario button{border:0;border-radius:8px;padding:11px;color:white;background:#00632c;font-size:16px;font-weight:800;cursor:pointer}
+#formulario button:hover{background:#07833d}
+.mensaje{min-height:0;padding:0;color:#075b29;font-size:14px;font-weight:700;text-align:center}
+.mensaje:not(:empty){background:#d9f4df;border-radius:8px;padding:9px}
+footer{min-height:83px;display:flex;align-items:center;justify-content:space-around;gap:18px;padding:13px 5%;color:white;background:linear-gradient(100deg,#00381c,#00572a,#002d18);border-top:4px solid #0b7438}
+.frase{font-family:Oswald,sans-serif;font-style:italic;font-size:26px;font-weight:700;white-space:nowrap}
+.frase i{color:var(--amarillo);margin-right:12px;font-size:30px}
+.redes{display:flex;gap:15px}.redes a{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;color:white;background:#1676d2;font-size:21px;text-decoration:none}
+.redes a:nth-child(2){background:#c42b91}.redes a:nth-child(3){background:#e62117}
+footer p{font-weight:700;text-align:center;white-space:nowrap}
+@media(max-width:1150px){.barra{height:auto;min-height:95px;flex-direction:column;padding:10px}.menu{flex-wrap:wrap;justify-content:center}.paneles{grid-template-columns:repeat(2,minmax(0,1fr))}.panel h2{font-size:23px}}
+@media(max-width:650px){.marca-texto small{font-size:16px}.marca-texto strong{font-size:30px}.escudo{width:65px;height:70px}.menu a{font-size:13px;padding:8px}.menu a i{font-size:15px}.portada{height:330px;padding:25px 6%;background-position:60% center}.portada h1{font-size:39px}.portada p{font-size:18px}.paneles{grid-template-columns:1fr;padding:12px}.panel h2{font-size:22px}.panel-cuerpo{height:275px}footer{flex-direction:column}.frase{font-size:20px;white-space:normal}}
