@@ -1,8 +1,0 @@
-ACADEMIA DE FUTBOL EL CAMPEON
-
-1. Descomprime la carpeta.
-2. Abre la carpeta en Visual Studio Code.
-3. Abre index.html y usa Live Server (Go Live), o abre index.html en tu navegador.
-4. Los archivos estilos.css y script.js deben permanecer junto a index.html.
-
-Nota: Las imagenes/fuentes/iconos externos requieren conexion a internet. El formulario muestra una confirmacion en pantalla, pero aun no guarda datos en MySQL.
