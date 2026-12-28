@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia Fútbol Pro</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <header class="sticky top-0 z-50 bg-slate-900/95 backdrop-blur border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <button onclick="mostrarPagina('inicio')" class="flex items-center gap-2 text-xl font-bold tracking-tight text-white hover:opacity-90 transition">
+                <i data-lucide="trophy" class="text-emerald-400 w-6 h-6"></i>
+                <span>Academia <span class="text-emerald-400">Fútbol Pro</span></span>
+            </button>
+
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+                <button onclick="mostrarPagina('inicio')" data-target="inicio" class="nav-btn active py-5 text-slate-300 hover:text-white transition">Inicio</button>
+                <button onclick="mostrarPagina('categorias')" data-target="categorias" class="nav-btn py-5 text-slate-300 hover:text-white transition">Categorías</button>
+                <button onclick="mostrarPagina('entrenadores')" data-target="entrenadores" class="nav-btn py-5 text-slate-300 hover:text-white transition">Entrenadores</button>
+                <button onclick="mostrarPagina('horarios')" data-target="horarios" class="nav-btn py-5 text-slate-300 hover:text-white transition">Horarios y Sedes</button>
+                <button onclick="mostrarPagina('inscripciones')" class="ml-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold px-4 py-2 rounded-lg transition">
+                    Inscribirme
+                </button>
+            </nav>
+
+            <button onclick="toggleMenuMovil()" class="md:hidden text-slate-300 hover:text-white p-2">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <div id="menu-movil" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 pb-4 space-y-2">
+            <button onclick="mostrarPagina('inicio')" class="block w-full text-left py-2 text-slate-200 hover:text-emerald-400">Inicio</button>
+            <button onclick="mostrarPagina('categorias')" class="block w-full text-left py-2 text-slate-200 hover:text-emerald-400">Categorías</button>
+            <button onclick="mostrarPagina('entrenadores')" class="block w-full text-left py-2 text-slate-200 hover:text-emerald-400">Entrenadores</button>
+            <button onclick="mostrarPagina('horarios')" class="block w-full text-left py-2 text-slate-200 hover:text-emerald-400">Horarios y Sedes</button>
+            <button onclick="mostrarPagina('inscripciones')" class="block w-full text-center bg-emerald-500 text-slate-950 font-semibold py-2 rounded-lg mt-2">Inscribirme</button>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="flex-grow">
+        <!-- 1. INICIO -->
+        <section id="inicio" class="page-section active">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 md:py-24 grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="inline-block bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+                        Temporada de Inscripciones Abierta
+                    </span>
+                    <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight mb-6">
+                        Forma tu talento en la cancha con <span class="text-emerald-400">profesionales</span>
+                    </h1>
+                    <p class="text-slate-400 text-lg mb-8">
+                        Entrenamiento técnico, táctico y físico para niños, jóvenes y adolescentes. Metodología moderna orientada al alto rendimiento y valores deportivos.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <button onclick="mostrarPagina('categorias')" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-6 py-3 rounded-xl transition flex items-center gap-2">
+                            Ver Categorías <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                        <button onclick="mostrarPagina('horarios')" class="bg-slate-800 hover:bg-slate-700 text-white font-semibold px-6 py-3 rounded-xl transition">
+                            Consultar Horarios
+                        </button>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-br from-emerald-900/40 to-slate-900 border border-slate-800 rounded-2xl p-8 space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-emerald-500/20 p-3 rounded-lg text-emerald-400"><i data-lucide="award" class="w-6 h-6"></i></div>
+                        <div>
+                            <h3 class="font-bold text-white text-lg">Entrenadores Certificados</h3>
+                            <p class="text-slate-400 text-sm">Exjugadores y directores técnicos con licencia oficial.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="bg-emerald-500/20 p-3 rounded-lg text-emerald-400"><i data-lucide="users" class="w-6 h-6"></i></div>
+                        <div>
+                            <h3 class="font-bold text-white text-lg">Grupos Reducidos</h3>
+                            <p class="text-slate-400 text-sm">Atención personalizada para potenciar las habilidades de cada alumno.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="bg-emerald-500/20 p-3 rounded-lg text-emerald-400"><i data-lucide="shield-check" class="w-6 h-6"></i></div>
+                        <div>
+                            <h3 class="font-bold text-white text-lg">Canchas de Primer Nivel</h3>
+                            <p class="text-slate-400 text-sm">Instalaciones seguras con césped sintético y natural.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. CATEGORÍAS -->
+        <section id="categorias" class="page-section">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-3">Nuestras Categorías</h2>
+                    <p class="text-slate-400">Programas adaptados a cada etapa de desarrollo futbolístico.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-emerald-500/50 transition">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">6 a 10 años</span>
+                            <h3 class="text-2xl font-bold text-white mt-2 mb-3">Infantil / Semillero</h3>
+                            <p class="text-slate-400 text-sm mb-6">Psicomotricidad, coordinación, dominio básico del balón y aprendizaje a través del juego en equipo.</p>
+                            <ul class="space-y-2 text-sm text-slate-300 mb-6">
+                                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> 3 sesiones por semana</li>
+                                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Partidos amistosos</li>
+                                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Uniforme incluido</li>
+                            </ul>
+                        </div>
+                        <button onclick="inscribirCategoria('Infantil (6 a 10 años)')" class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold py-2.5 rounded-lg transition">Inscribir en Infantil</button>
+                    </div>
+                    <div class="bg-slate-900 border border-emerald-500/60 rounded-2xl p-6 flex flex-col justify-between shadow-lg shadow-emerald-950/30">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">11 a 15 años</span>
+                            <h3 class="text-2xl font-bold text-white mt-2 mb-3">Juvenil / Formativo</h3>
+                            <p class="text-slate-400 text-sm mb-6">Perfeccionamiento técnico, conceptos tácticos, control de espacios y preparación física progresiva.</p>
+                            <ul class="space-y-2 text-sm text-slate-300 mb-6">
+                                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> 4 sesiones por semana</li>
+                                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Participación en ligas locales</li>
+                                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Evaluación trimestral</li>
+                            </ul>
+                        </div>
+                        <button onclick="inscribirCategoria('Juvenil (11 a 15 años)')" class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold py-2.5 rounded-lg transition">Inscribir en Juvenil</button>
+                    </div>
+                    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-emerald-500/50 transition">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">16 a 19 años</span>
+                            <h3 class="text-2xl font-bold text-white mt-2 mb-3">Sub-19 / Competitivo</h3>
+                            <p class="text-slate-400 text-sm mb-6">Alto rendimiento, táctica avanzada, preparación física intensiva y visorías para clubes.</p>
+                            <ul class="space-y-2 text-sm text-slate-300 mb-6">
+                                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> 5 sesiones por semana</li>
+                                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Análisis de video</li>
+                                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-400"></i> Torneos regionales</li>
+                            </ul>
+                        </div>
+                        <button onclick="inscribirCategoria('Sub-19 (16 a 19 años)')" class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold py-2.5 rounded-lg transition">Inscribir en Sub-19</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. ENTRENADORES -->
+        <section id="entrenadores" class="page-section">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-3">Cuerpo Técnico</h2>
+                    <p class="text-slate-400">Profesionales apasionados por la formación integral del futbolista.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 text-center">
+                        <div class="w-20 h-20 mx-auto bg-emerald-500/20 text-emerald-400 rounded-full flex items-center justify-center mb-4"><i data-lucide="user" class="w-10 h-10"></i></div>
+                        <h3 class="text-xl font-bold text-white">Carlos Mendoza</h3>
+                        <p class="text-emerald-400 text-sm font-medium mb-3">Director Técnico General</p>
+                        <p class="text-slate-400 text-sm">Licencia Pro de entrenador con más de 12 años formando talentos en divisiones menores.</p>
+                    </div>
+                    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 text-center">
+                        <div class="w-20 h-20 mx-auto bg-emerald-500/20 text-emerald-400 rounded-full flex items-center justify-center mb-4"><i data-lucide="activity" class="w-10 h-10"></i></div>
+                        <h3 class="text-xl font-bold text-white">Andrés Vargas</h3>
+                        <p class="text-emerald-400 text-sm font-medium mb-3">Preparador Físico</p>
+                        <p class="text-slate-400 text-sm">Especialista en prevención de lesiones, velocidad, agilidad y acondicionamiento deportivo.</p>
+                    </div>
+                    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 text-center">
+                        <div class="w-20 h-20 mx-auto bg-emerald-500/20 text-emerald-400 rounded-full flex items-center justify-center mb-4"><i data-lucide="hand" class="w-10 h-10"></i></div>
+                        <h3 class="text-xl font-bold text-white">Luis Paredes</h3>
+                        <p class="text-emerald-400 text-sm font-medium mb-3">Entrenador de Arqueros</p>
+                        <p class="text-slate-400 text-sm">Exarquero profesional enfocado en técnica bajo los tres palos, juego con los pies y liderazgo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. HORARIOS Y SEDES -->
+        <section id="horarios" class="page-section">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 py-16">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-3">Horarios y Sedes</h2>
+                    <p class="text-slate-400">Elige el turno que mejor se adapte a tus estudios o actividades.</p>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden mb-10">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-slate-800/70 text-slate-300 text-sm">
+                                    <th class="p-4">Categoría</th>
+                                    <th class="p-4">Días</th>
+                                    <th class="p-4">Horario</th>
+                                    <th class="p-4">Sede</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-800 text-sm">
+                                <tr class="hover:bg-slate-800/40">
+                                    <td class="p-4 font-semibold text-white">Infantil (6 - 10 años)</td>
+                                    <td class="p-4 text-slate-300">Lun / Mié / Vie</td>
+                                    <td class="p-4 text-emerald-400 font-medium">3:30 PM - 5:00 PM</td>
+                                    <td class="p-4 text-slate-300">Complejo Deportivo Norte</td>
+                                </tr>
+                                <tr class="hover:bg-slate-800/40">
+                                    <td class="p-4 font-semibold text-white">Juvenil (11 - 15 años)</td>
+                                    <td class="p-4 text-slate-300">Mar / Jue / Sáb</td>
+                                    <td class="p-4 text-emerald-400 font-medium">4:00 PM - 6:00 PM</td>
+                                    <td class="p-4 text-slate-300">Estadio Municipal Sur</td>
+                                </tr>
+                                <tr class="hover:bg-slate-800/40">
+                                    <td class="p-4 font-semibold text-white">Sub-19 (16 - 19 años)</td>
+                                    <td class="p-4 text-slate-300">Lun a Vie</td>
+                                    <td class="p-4 text-emerald-400 font-medium">6:00 PM - 8:00 PM</td>
+                                    <td class="p-4 text-slate-300">Estadio Municipal Sur</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <button onclick="mostrarPagina('inscripciones')" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-8 py-3 rounded-xl transition">Separar mi cupo ahora</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. INSCRIPCIONES -->
+        <section id="inscripciones" class="page-section">
+            <div class="max-w-2xl mx-auto px-4 sm:px-6 py-16">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-3">Formulario de Inscripción</h2>
+                    <p class="text-slate-400">Completa tus datos para agendar una clase de prueba gratuita.</p>
+                </div>
+                <form id="form-inscripcion" onsubmit="enviarFormulario(event)" class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8 space-y-5">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-300 mb-1">Nombre completo del jugador</label>
+                        <input type="text" id="nombre" required placeholder="Ej. Mateo Ramírez" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-emerald-500">
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-300 mb-1">Edad</label>
+                            <input type="number" id="edad" min="5" max="25" required placeholder="Ej. 12" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-emerald-500">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-300 mb-1">Teléfono / WhatsApp</label>
+                            <input type="tel" id="telefono" required placeholder="Ej. 987 654 321" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-emerald-500">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-300 mb-1">Categoría</label>
+                        <select id="categoria-select" required class="w-full bg-slate-950 border border-slate-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-emerald-500">
+                            <option value="Infantil (6 a 10 años)">Infantil (6 a 10 años)</option>
+                            <option value="Juvenil (11 a 15 años)">Juvenil (11 a 15 años)</option>
+                            <option value="Sub-19 (16 a 19 años)">Sub-19 (16 a 19 años)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold py-3 rounded-xl transition">Enviar Inscripción</button>
+                    <div id="mensaje-exito" class="hidden bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-sm p-4 rounded-lg text-center">
+                        ¡Registro enviado con éxito! Nos pondremos en contacto contigo pronto.
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 border-t border-slate-800 py-8 text-center text-sm text-slate-500">
+        <p>© 2026 Academia Fútbol Pro. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Lógica JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
