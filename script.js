@@ -1,47 +1,63 @@
 // Inicializar iconos de Lucide
-lucide.createIcons();
+if (typeof lucide !== 'undefined') {
+    lucide.createIcons();
+}
 
 // Función principal para navegar entre secciones
 function mostrarPagina(idPagina) {
-    const secciones = document.querySelectorAll('.page-section');
-    secciones.forEach(sec => sec.classList.remove('active'));
-
     const paginaActiva = document.getElementById(idPagina);
-    if (paginaActiva) {
-        paginaActiva.classList.add('active');
+    if (!paginaActiva) {
+        console.error('No se encontró la sección con id:', idPagina);
+        return;
     }
 
-    const botones = document.querySelectorAll('.nav-btn');
-    botones.forEach(btn => {
-        if (btn.dataset.target === idPagina) {
-            btn.classList.add('active');
-        } else {
-            btn.classList.remove('active');
-        }
+    // Ocultar todas las secciones
+    document.querySelectorAll('.page-section').forEach(sec => {
+        sec.classList.remove('active');
     });
 
-    document.getElementById('menu-movil').classList.add('hidden');
+    // Mostrar solo la sección elegida
+    paginaActiva.classList.add('active');
+
+    // Marcar el botón activo en el menú
+    document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.target === idPagina);
+    });
+
+    // Cerrar menú móvil si está abierto
+    const menuMovil = document.getElementById('menu-movil');
+    if (menuMovil) {
+        menuMovil.classList.add('hidden');
+    }
+
+    // Subir al inicio de la pantalla
     window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 // Preseleccionar categoría y llevar al formulario
 function inscribirCategoria(nombreCategoria) {
-    document.getElementById('categoria-select').value = nombreCategoria;
+    const select = document.getElementById('categoria-select');
+    if (select) {
+        const existe = Array.from(select.options).some(opt => opt.value === nombreCategoria);
+        if (existe) select.value = nombreCategoria;
+    }
     mostrarPagina('inscripciones');
 }
 
 // Mostrar/ocultar menú en celulares
 function toggleMenuMovil() {
     const menu = document.getElementById('menu-movil');
-    menu.classList.toggle('hidden');
+    if (menu) menu.classList.toggle('hidden');
 }
 
 // Manejar el envío del formulario
 function enviarFormulario(event) {
     event.preventDefault();
-    document.getElementById('mensaje-exito').classList.remove('hidden');
-    document.getElementById('form-inscripcion').reset();
+    const mensaje = document.getElementById('mensaje-exito');
+    const form = document.getElementById('form-inscripcion');
+    if (mensaje) mensaje.classList.remove('hidden');
+    if (form) form.reset();
     setTimeout(() => {
-        document.getElementById('mensaje-exito').classList.add('hidden');
+        if (mensaje) mensaje.classList.add('hidden');
     }, 5000);
 }
